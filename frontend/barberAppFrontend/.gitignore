@@ -1,0 +1,23 @@
+# Dependencies
+/node_modules
+
+# Vite build output
+/dist
+
+# Vite cache
+.vite/
+
+# Environment Variables
+# Asla gizli API anahtarlarınızı GitHub'a göndermeyin!
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# OS generated files (Windows/macOS)
+.DS_Store
+Thumbs.db
+desktop.ini
